@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Pal | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header span {
+      color: #38bdf8;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #cbd5f5;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      border-left: 5px solid #38bdf8;
+      padding-left: 15px;
+    }
+
+    .about p {
+      max-width: 800px;
+      color: #d1d5db;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+      color: #9ca3af;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <div>
+      <h1>Hi, I'm <span>Rahul Pal</span></h1>
+      <p>CSE Student | Web Developer</p>
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am a Computer Science Engineering student at OIST, Bhopal, currently in my second year. I have a strong interest in web development and enjoy building modern, responsive, and user-friendly websites. Along with web technologies like HTML, CSS, and JavaScript, I am learning Data Structures and Algorithms using C++ and Java. I am passionate about improving my problem-solving skills and continuously growing as a developer.
+    </p>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+      <div class="card">
+        <h3>Programming Languages</h3>
+        <p>C++, Java</p>
+      </div>
+      <div class="card">
+        <h3>DSA</h3>
+        <p>Beginner level problem solving</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section>
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A modern responsive portfolio website built using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>DSA Practice Programs</h3>
+        <p>Collection of basic data structure and algorithm problems solved using C++ and Java.</p>
+      </div>
+      <div class="card">
+        <h3>Landing Page Design</h3>
+        <p>A clean and modern landing page layout focusing on UI and responsiveness.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Rahul Pal | CSE Student | Web Developer</p>
+  </footer>
+
+</body>
+</html>
